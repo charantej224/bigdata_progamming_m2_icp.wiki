@@ -22,6 +22,15 @@ Merge Sort AlgorithmMerge Sort is a Divide and Conquer algorithm. It divides inp
 ### Outputs with Logs:  
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp2/Q1_mergesort_v1/Screenshot%20from%202019-10-22%2011-50-50.png)  
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp2/Q1_mergesort_v1/Screenshot%20from%202019-10-22%2011-51-24.png)
+## Challenge 1 (With inbuilt code):  
+### Algorithms:  
+### Source Code with Inputs:  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp2/Q1_mergesort_v2/Screenshot%20from%202019-10-22%2011-53-42.png)
+### Outputs with Logs:  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp2/Q1_mergesort_v2/Screenshot%20from%202019-10-22%2011-54-11.png)   
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp2/Q1_mergesort_v2/Screenshot%20from%202019-10-22%2011-54-20.png)  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp2/Q1_mergesort_v2/Screenshot%20from%202019-10-22%2011-54-28.png)  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp2/Q1_mergesort_v2/Screenshot%20from%202019-10-22%2011-54-37.png)  
 
 ## Challenge 2 :
 Implement Depth First Search in Graph in Apache Spark  
