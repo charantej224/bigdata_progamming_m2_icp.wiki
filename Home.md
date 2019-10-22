@@ -7,3 +7,4 @@ Apache Spark is a lightning-fast unified analytics engine for big data and machi
 
 RDD(Resilient Distributed Dataset) could be thought as an immutable parallel data structure with failure recovery possibilities. It provides API for various transformations and materializations of data as well as for control over caching and partitioning of elements to optimize data placement. RDD can be created either from external storage or from another RDD and stores information about its parents to optimize execution (via pipelining of operations) and recompute partition in case of failure  
 
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/general/Screenshot%20from%202019-10-22%2011-46-43.png)
