@@ -34,3 +34,8 @@ Merge Sort AlgorithmMerge Sort is a Divide and Conquer algorithm. It divides inp
 
 ## Challenge 2 :
 Implement Depth First Search in Graph in Apache Spark  
+### Algorithm:  
+### Source Code with Inputs:  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp2/Q2_Graph_traversal/Screenshot%20from%202019-10-22%2011-56-55.png)
+### Outputs with Logs:   
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp2/Q2_Graph_traversal/Screenshot%20from%202019-10-22%2011-58-11.png)
