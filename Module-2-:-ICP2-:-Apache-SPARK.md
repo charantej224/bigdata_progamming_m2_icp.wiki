@@ -15,11 +15,11 @@ https://medium.com/basecs/deep-dive-through-a-graph-dfs-traversal-8177df5d0f13
 
 ## Challenge 1 :
 Merge Sort AlgorithmMerge Sort is a Divide and Conquer algorithm. It divides input array in two halves, calls itself for the two halves and then merges the two sorted halves. The merge () function is used for merging two halves. The merge (arr, l, m, r) is key process that assumes that arr[l..m] and arr[m+1..r] are sorted and merges the two sorted sub-arrays into one   
-Algorithms:  
-Source Code with Inputs:  
+### Algorithms:  
+### Source Code with Inputs:  
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp2/Q1_mergesort_v1/Screenshot%20from%202019-10-22%2011-50-02.png)  
 
-Outputs with Logs:  
+### Outputs with Logs:  
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp2/Q1_mergesort_v1/Screenshot%20from%202019-10-22%2011-50-50.png)  
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp2/Q1_mergesort_v1/Screenshot%20from%202019-10-22%2011-51-24.png)
 
