@@ -8,6 +8,7 @@
 ### Limitations:   
 * Scala and apache-sparkcore dependencies are tightly coupled, any miss in the version will result in downloading dependecies error.
 * All the implementation for the ICPs are done reading the local file, not from HDFS.
+* unfamiliarity of scala code tends to takes good amount of time to deal with higher order functions.
 
 ### References:
 https://www.hackerearth.com/practice/algorithms/sorting/merge-sort/tutorial/
