@@ -1,13 +1,13 @@
-Installations:
-Java 8 needs to be installed on native machine.
-Scala needs to be installed on Native machine.
-Intellij with Scala Plugin needs to be installed.
-sbt installation required.
-Spark shell needs to be installed (not required for ICP though)
+### Installations:   
+* Java 8 needs to be installed on native machine.
+* Scala needs to be installed on Native machine.
+* Intellij with Scala Plugin needs to be installed.
+* sbt installation required.
+* Spark shell needs to be installed (not required for ICP though)
 
-Limitations:
-Scala and apache-sparkcore dependencies are tightly coupled, any miss in the version will result in downloading dependecies error.
-All the implementation for the ICPs are done reading the local file, not from HDFS.
+### Limitations:   
+* Scala and apache-sparkcore dependencies are tightly coupled, any miss in the version will result in downloading dependecies error.
+* All the implementation for the ICPs are done reading the local file, not from HDFS.
 
 
 ## Challenge 1 :
