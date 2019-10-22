@@ -35,6 +35,12 @@ Merge Sort AlgorithmMerge Sort is a Divide and Conquer algorithm. It divides inp
 ## Challenge 2 :
 Implement Depth First Search in Graph in Apache Spark  
 ### Algorithm:  
+Depth first Search:   
+Depth-first search (DFS) is an algorithm for traversing or searching tree or graph data structures. The algorithm starts at the root node (selecting some arbitrary node as the root node in the case of a graph) and explores as far as possible along each branch before backtracking   
+
+Breadth-first search:   
+Breadth-first search (BFS) is an algorithm for traversing or searching tree or graph data structures. It starts at the tree root (or some arbitrary node of a graph, sometimes referred to as a 'search key'[1]), and explores all of the neighbor nodes at the present depth prior to moving on to the nodes at the next depth level.
+
 ### Source Code with Inputs:  
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp2/Q2_Graph_traversal/Screenshot%20from%202019-10-22%2011-56-55.png)
 ### Outputs with Logs:   
