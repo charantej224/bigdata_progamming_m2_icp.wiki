@@ -27,15 +27,21 @@ Load the file from the class path location. Load it using read CSV file from the
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q1/Screenshot%20from%202019-10-29%2015-30-25.png)  
 
 ### 1.Importthe dataset and create data framesdirectly on import.  
+Used spark context to read as csv with options having inference and header true.  
+
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q1/Q1_1_importdata.png)
 ### 2.Save data to file.  
+ Using dataframe.write method to write the outfile into a path.
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q1/Q1_2_SaveDataToFile.png)
 ### 3.Check for Duplicate records in the dataset.  
+Initially printed the count of the records, then dropped using dataframe dropDuplicates method and then followed by priting the duplicated count. Inference, would there are no duplicate values.
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q1/Q1_3_OriginalCount.png)
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q1/Q1_3_DropDuplicateCount.png)
 ### 4.Apply Union operation on the dataset and order the output by CountryName alphabetically.   
+Use the original dataset to split them into two, then run the operations of union to add them back.  
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q1/Q1_4_unoin_orderby_country.png)  
 ### 5.Use Groupby Query based ontreatment.    
+Used Groupby query using the dataframe.
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q1/Q1_5_groupBy.png)  
 
 ## Challenge 2:  
