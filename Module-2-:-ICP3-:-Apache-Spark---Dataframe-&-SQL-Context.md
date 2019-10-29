@@ -1,10 +1,10 @@
-Installations:  
+## Installations:  
 1. Scala library for SQL Context needs to be added in addition to previous installations   
 
-Limitations:  
+## Limitations:  
 1. I had machine level limitations, as my machine tends to get slow despite having i7 processor. so I had to run some operations by taking a subset of the entire data, not to slowdown or hung state.  
 
-References:  
+## References:  
 1. https://stackoverflow.com/questions/51689460/select-specific-columns-from-spark-  
 2. https://jaceklaskowski.gitbooks.io/mastering-spark-sql/spark-sql-aggregate-functions.html  
 
