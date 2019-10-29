@@ -18,14 +18,16 @@ SQLContext is your gateway to SparkSQL. Here is how you create a SQLContext usin
 val sqlContext = new org.apache.spark.sql.SQLContext(sc)
 Once you have the SQLContext you can start working with DataFrame, DataSet etc.
 
-Part –1:  
+## Challenge 1:  
 1.Importthe dataset and create data framesdirectly on import. 
 2.Save data to file.
 3.Check for Duplicate records in the dataset.
 4.Apply Union operation on the dataset and order the output by CountryName alphabetically. 
-5.Use Groupby Query based ontreatment.
-Part –2:  
+5.Use Groupby Query based ontreatment.  
+
+## Challenge 2:  
 1.Apply the basic queries related to Joins and aggregate functions (at least 2)
-2.Write a query to fetch 13th Row in the dataset. 
-Part –3:(bonus)  
+2.Write a query to fetch 13th Row in the dataset.  
+
+## Challenge 3:(bonus)  
 1.Write a parseLine method to split the comma-delimited row and create a Data frame.
