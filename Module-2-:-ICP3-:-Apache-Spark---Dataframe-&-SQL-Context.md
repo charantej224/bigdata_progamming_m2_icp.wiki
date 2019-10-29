@@ -19,28 +19,54 @@ val sqlContext = new org.apache.spark.sql.SQLContext(sc)
 Once you have the SQLContext you can start working with DataFrame, DataSet etc.
 
 ## Challenge 1: 
-Input Data:  
+### Input Data:  
 [https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/icp3/survey.csv](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/icp3/survey.csv)
 
-Algorithm :  
+### Algorithm :  
 Load the file from the class path location. Load it using read CSV file from the inbuilt functions. then apply conditions likewise sql.  
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q1/Screenshot%20from%202019-10-29%2015-30-25.png)  
 
-1.Importthe dataset and create data framesdirectly on import.  
+### 1.Importthe dataset and create data framesdirectly on import.  
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q1/Q1_1_importdata.png)
-2.Save data to file.  
+### 2.Save data to file.  
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q1/Q1_2_SaveDataToFile.png)
-3.Check for Duplicate records in the dataset.  
+### 3.Check for Duplicate records in the dataset.  
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q1/Q1_3_OriginalCount.png)
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q1/Q1_3_DropDuplicateCount.png)
-4.Apply Union operation on the dataset and order the output by CountryName alphabetically.   
+### 4.Apply Union operation on the dataset and order the output by CountryName alphabetically.   
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q1/Q1_4_unoin_orderby_country.png)  
-5.Use Groupby Query based ontreatment.    
+### 5.Use Groupby Query based ontreatment.    
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q1/Q1_5_groupBy.png)  
 
 ## Challenge 2:  
-1.Apply the basic queries related to Joins and aggregate functions (at least 2)  
-2.Write a query to fetch 13th Row in the dataset.    
+### Input Data:  
+[https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/icp3/survey.csv](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/icp3/survey.csv)
+
+### Algorithm :  
+The dataframe is avaialble in the memory, register a temporary table and query using join conditions at dataframe level and as sql context.
+Post that using group by condition to find out average age in each nation.
+using minumum, maximum, average by code and direct operation on dataframe.
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q2/Screenshot%20from%202019-10-29%2016-00-41.png)
+### 1.Apply the basic queries related to Joins and aggregate functions (at least 2)    
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q2/Screenshot%20from%202019-10-29%2015-43-17.png)
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q2/Screenshot%20from%202019-10-29%2015-43-35.png)
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q2/Screenshot%20from%202019-10-29%2015-45-12.png)
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q2/Screenshot%20from%202019-10-29%2015-45-25.png)
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q2/Screenshot%20from%202019-10-29%2015-45-33.png)
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q2/Screenshot%20from%202019-10-29%2015-45-40.png)
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q2/Screenshot%20from%202019-10-29%2015-45-53.png)
+
+### 2.Write a query to fetch 13th Row in the dataset.     
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q2/Screenshot%20from%202019-10-29%2015-46-02.png)
 
 ## Challenge 3:(bonus)  
-1.Write a parseLine method to split the comma-delimited row and create a Data frame.  
+### Input Data:  
+[https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/icp3/survey.csv](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/icp3/survey.csv)
+
+### Algorithm :  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Bonus/Screenshot%20from%202019-10-29%2015-31-21.png)
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Bonus/Screenshot%20from%202019-10-29%2015-31-35.png)
+
+### 1.Write a parseLine method to split the comma-delimited row and create a Data frame. 
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Bonus/Screenshot%20from%202019-10-29%2015-47-57.png)  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Bonus/Screenshot%20from%202019-10-29%2015-48-05.png)
