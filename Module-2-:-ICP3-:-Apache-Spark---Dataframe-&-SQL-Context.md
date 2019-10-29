@@ -18,12 +18,25 @@ SQLContext is your gateway to SparkSQL. Here is how you create a SQLContext usin
 val sqlContext = new org.apache.spark.sql.SQLContext(sc)
 Once you have the SQLContext you can start working with DataFrame, DataSet etc.
 
-## Challenge 1:  
+## Challenge 1: 
+Input Data:  
+[https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/icp3/survey.csv](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/icp3/survey.csv)
+
+Algorithm :  
+Load the file from the class path location. Load it using read CSV file from the inbuilt functions. then apply conditions likewise sql.  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q1/Screenshot%20from%202019-10-29%2015-30-25.png)  
+
 1.Importthe dataset and create data framesdirectly on import.  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q1/Q1_1_importdata.png)
 2.Save data to file.  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q1/Q1_2_SaveDataToFile.png)
 3.Check for Duplicate records in the dataset.  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q1/Q1_3_OriginalCount.png)
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q1/Q1_3_DropDuplicateCount.png)
 4.Apply Union operation on the dataset and order the output by CountryName alphabetically.   
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q1/Q1_4_unoin_orderby_country.png)  
 5.Use Groupby Query based ontreatment.    
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Q1/Q1_5_groupBy.png)  
 
 ## Challenge 2:  
 1.Apply the basic queries related to Joins and aggregate functions (at least 2)  
