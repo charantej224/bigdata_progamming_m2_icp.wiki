@@ -64,6 +64,7 @@ using minumum, maximum, average by code and direct operation on dataframe.
 [https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/icp3/survey.csv](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/icp3/survey.csv)
 
 ### Algorithm :  
+Read the file as text file using spark context. Stream this file into filter to filter out the header and then map it against split method and then create a row field. This would create a resilent distributed dataset (RDD) which can then further be used to show the data. 
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Bonus/Screenshot%20from%202019-10-29%2015-31-21.png)
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp3/Bonus/Screenshot%20from%202019-10-29%2015-31-35.png)
 
