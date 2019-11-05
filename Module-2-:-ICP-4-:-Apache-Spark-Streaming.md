@@ -13,11 +13,16 @@ Spark Streaming is an extension of the core Spark API that enables scalable, hig
 * https://spark.apache.org/docs/2.2.0/streaming-programming-guide.html
 
 ## Challenge 1:
+Spark Streaming using log file generator. Use the instructions in the slides
 ### Algorithm
+Use a Scala class to write the text files into log directory subsequently getting streamed by the other process. Its also observed that the process is not real time but its run the process in batch. 
 ### Inputs
+
 ### Ouputs
 
 ## Challenge 2:
+Write a spark word count program of Spark Streaming received from a data server listening on a TCP socket.
 ### Algorithm
+Writing from the console of netstat and then writing the values into console. 
 ### Inputs
 ### Ouputs
