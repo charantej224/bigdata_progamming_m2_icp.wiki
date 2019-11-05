@@ -33,6 +33,10 @@ Below is the utility code to generate the files for the streaming in the log dir
 Write a spark word count program of Spark Streaming received from a data server listening on a TCP socket.
 ### Algorithm
 Writing from the console of netstat and then writing the values into console. 
-
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp4/Q2/Screenshot%20from%202019-11-04%2019-01-20.png)
 ### Inputs
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp4/Q2/Screenshot%20from%202019-11-04%2019-01-32.png)
 ### Ouputs
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp4/Q2/Screenshot%20from%202019-11-04%2018-50-19.png)
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp4/Q2/Screenshot%20from%202019-11-04%2018-50-41.png)
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp4/Q2/Screenshot%20from%202019-11-04%2018-50-50.png)
