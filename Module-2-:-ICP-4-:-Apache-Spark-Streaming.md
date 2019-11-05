@@ -6,7 +6,7 @@ Spark Streaming is an extension of the core Spark API that enables scalable, hig
 * Dependency of spark streaming is required in SBT file.
 
 ### Limitations:
-* the input streams are really converted into micro batches,so its really not a streaming
+* the input streams are really converted into micro batches,so its really not a real time streaming
 
 ### References:
 * https://medium.com/@anicolaspp/spark-streaming-and-twitter-sentiment-analysis-c860938d484
