@@ -16,13 +16,23 @@ Spark Streaming is an extension of the core Spark API that enables scalable, hig
 Spark Streaming using log file generator. Use the instructions in the slides
 ### Algorithm
 Use a Scala class to write the text files into log directory subsequently getting streamed by the other process. Its also observed that the process is not real time but its run the process in batch. 
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp4/Q1/Screenshot%20from%202019-11-04%2018-23-45.png)
 ### Inputs
+Below is the utility code to generate the files for the streaming in the log directory. There will be 5 seconds delay between creation of files.
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp4/Q1/Screenshot%20from%202019-11-04%2018-23-13.png)  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp4/Q1/Screenshot%20from%202019-11-04%2018-25-49.png)
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp4/Q1/Screenshot%20from%202019-11-04%2018-34-27.png)
 
 ### Ouputs
-
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp4/Q1/Screenshot%20from%202019-11-04%2018-25-56.png)
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp4/Q1/Screenshot%20from%202019-11-04%2018-36-39.png)
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp4/Q1/Screenshot%20from%202019-11-04%2018-36-50.png)  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp4/Q1/Screenshot%20from%202019-11-04%2018-36-57.png)
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp4/Q1/Screenshot%20from%202019-11-04%2018-37-09.png)
 ## Challenge 2:
 Write a spark word count program of Spark Streaming received from a data server listening on a TCP socket.
 ### Algorithm
 Writing from the console of netstat and then writing the values into console. 
+
 ### Inputs
 ### Ouputs
