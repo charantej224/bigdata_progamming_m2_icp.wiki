@@ -11,3 +11,13 @@ Spark Streaming is an extension of the core Spark API that enables scalable, hig
 ### References:
 * https://medium.com/@anicolaspp/spark-streaming-and-twitter-sentiment-analysis-c860938d484
 * https://spark.apache.org/docs/2.2.0/streaming-programming-guide.html
+
+Challenge 1:
+Algorithm
+Inputs
+Ouputs
+
+Challenge 2:
+Algorithm
+Inputs
+Ouputs
