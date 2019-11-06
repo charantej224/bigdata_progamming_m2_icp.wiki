@@ -40,3 +40,18 @@ Writing from the console of netstat and then writing the values into console.
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp4/Q2/Screenshot%20from%202019-11-04%2018-50-19.png)
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp4/Q2/Screenshot%20from%202019-11-04%2018-50-41.png)
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp4/Q2/Screenshot%20from%202019-11-04%2018-50-50.png)
+
+## Bonus Challenge:
+Spark Streaming for Character Frequency using TCP Socket:
+Output Example
+Character 
+Count =>List of Words (Distinct)
+2=>[to, in, go] 
+3=>[the, law, and, can, how]
+4=>[java, data, file]
+### Algorithm
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp4/bonus/Screenshot%20from%202019-11-06%2015-31-57.png)
+### Inputs
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp4/bonus/Screenshot%20from%202019-11-06%2015-30-03.png)
+### Ouputs
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp4/bonus/Screenshot%20from%202019-11-06%2015-30-12.png)
