@@ -44,11 +44,11 @@ Writing from the console of netstat and then writing the values into console.
 ## Bonus Challenge:
 Spark Streaming for Character Frequency using TCP Socket:
 Output Example
-Character 
-Count =>List of Words (Distinct)
-2=>[to, in, go] 
-3=>[the, law, and, can, how]
-4=>[java, data, file]
+Character  
+Count =>List of Words (Distinct)  
+2=>[to, in, go]   
+3=>[the, law, and, can, how]   
+4=>[java, data, file]  
 ### Algorithm
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp4/bonus/Screenshot%20from%202019-11-06%2015-31-57.png)
 ### Inputs
