@@ -31,7 +31,7 @@ https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp5/Q_BONUS/Screenshot%20from%202019-11-12%2020-10-44.png)  
 
 2.Concatenate chunks into list & convert to DataFrame  
-![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp5/Q_BONUS/Screenshot%20from%202019-11-12%2020-11-09.png)
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp5/Q_BONUS/Screenshot%20from%202019-11-12%2020-11-09.png)   
 3.Remove duplicates  
 4.Name Columns  
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp5/Q_BONUS/Screenshot%20from%202019-11-12%2020-11-43.png)
