@@ -41,12 +41,12 @@ https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp5/Q_BONUS/Screenshot%20from%202019-11-12%2021-23-32.png)
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp5/Q_BONUS/Screenshot%20from%202019-11-12%2021-23-23.png)
 7.Show some vertices  
-
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp5/Q_BONUS/Screenshot%20from%202019-11-12%2021-23-23.png)  
 8.Show some edges  
 9.Vertex in-Degree  
-![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp5/Q_BONUS/Screenshot%20from%202019-11-12%2020-12-34.png)
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp5/Q_BONUS/Screenshot%20from%202019-11-12%2020-12-34.png)  
 10.Vertex out-Degree  
-![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp5/Q_BONUS/Screenshot%20from%202019-11-12%2020-12-43.png)
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp5/Q_BONUS/Screenshot%20from%202019-11-12%2020-12-43.png)  
 11.Apply the motif findings.  
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp5/Q_BONUS/Screenshot%20from%202019-11-12%2020-17-58.png)
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp5/Q_BONUS/Screenshot%20from%202019-11-12%2020-18-17.png)
