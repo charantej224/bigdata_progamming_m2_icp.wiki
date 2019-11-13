@@ -15,6 +15,9 @@ GraphFrames also provide powerful tools for running queries and standard graph a
 1. Issues encountered with version of the Scala being that graph frame has got compatibility issues
 2. Graphframe requires resolver group to resolve the required dependency.
 
+## Logs generated:
+https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp5/Logs/logs.txt
+
 ## Challenges:  
 1.Import the dataset as a csv file and create data frames directly on import than create graph out of the data frame created.  
 2.Concatenate chunks into list & convert to DataFrame  
