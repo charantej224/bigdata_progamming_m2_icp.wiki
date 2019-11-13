@@ -28,7 +28,8 @@ https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp
 ### Outputs  
 1.Import the dataset as a csv file and create data frames directly on import than create graph out of the data frame created.  
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp5/Q_BONUS/Screenshot%20from%202019-11-12%2020-10-36.png)
-![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp5/Q_BONUS/Screenshot%20from%202019-11-12%2020-10-44.png)
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp5/Q_BONUS/Screenshot%20from%202019-11-12%2020-10-44.png)  
+
 2.Concatenate chunks into list & convert to DataFrame  
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp5/Q_BONUS/Screenshot%20from%202019-11-12%2020-11-09.png)
 3.Remove duplicates  
