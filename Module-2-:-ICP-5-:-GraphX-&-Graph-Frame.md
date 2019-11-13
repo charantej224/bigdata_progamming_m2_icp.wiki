@@ -51,8 +51,8 @@ https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp
 
 ## Bonus:   
 1.Vertex degree  
-![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp5/Q_BONUS/Screenshot%20from%202019-11-12%2020-18-48.png)
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp5/Q_BONUS/Screenshot%20from%202019-11-12%2020-18-48.png)  
 2.What are the most common destinations in the dataset from location to location?  
-![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp5/Q_BONUS/Screenshot%20from%202019-11-12%2020-19-07.png)
-3.What is the station with the highest ratio of in degrees but fewest out degrees? As in, what station acts as almost a pure trip sink? A station where trips end at but rarely start from.  
-4.Save graphs generated to a file.  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp5/Q_BONUS/Screenshot%20from%202019-11-12%2020-19-07.png)   
+3.What is the station with the highest ratio of in degrees but fewest out degrees? As in, what station acts as almost a pure trip sink? A station where trips end at but rarely start from.   
+4.Save graphs generated to a file.   
