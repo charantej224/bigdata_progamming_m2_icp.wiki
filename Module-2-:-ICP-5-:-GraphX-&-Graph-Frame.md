@@ -1,5 +1,5 @@
-Challenges:
-1.Import the dataset as a csv file and create data framesdirectly on importthan create graph out of the data frame created.  
+## Challenges:  
+1.Import the dataset as a csv file and create data frames directly on import than create graph out of the data frame created.  
 2.Concatenate chunks into list & convert to DataFrame  
 3.Remove duplicates  
 4.Name Columns  
@@ -11,7 +11,7 @@ Challenges:
 10.Vertex out-Degree  
 11.Apply the motif findings.  
 
-Bonus   
+## Bonus:   
 1.Vertex degree  
 2.What are the most common destinations in the dataset from location to location?  
 3.What is the station with the highest ratio of in degrees but fewest out degrees? As in, what station acts as almost a pure trip sink? A station where trips end at but rarely start from.  
