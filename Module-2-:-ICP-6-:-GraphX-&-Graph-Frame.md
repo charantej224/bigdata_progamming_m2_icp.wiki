@@ -17,11 +17,23 @@ GraphFrames also provide powerful tools for running queries and standard graph a
 
 ## Challenges:
 1. Import the dataset as a csv file and create data framesdirectly on import than create graph out of the data frame created.  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp6/Screenshot%20from%202019-11-18%2021-36-16.png)
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp6/Screenshot%20from%202019-11-18%2021-37-05.png)  
 2. Triangle Count  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp6/Screenshot%20from%202019-11-18%2021-39-10.png)  
 3. Find Shortest Paths w.r.t. Landmarks  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp6/Screenshot%20from%202019-11-18%2021-39-41.png)  
 4. Apply Page Rank algorithm on the dataset.  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp6/Screenshot%20from%202019-11-18%2021-40-18.png)
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp6/Screenshot%20from%202019-11-18%2021-40-29.png)  
 5. Save graphs generated to a file.  
-
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp6/Screenshot%20from%202019-11-18%2021-41-22.png)
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp6/Screenshot%20from%202019-11-18%2021-41-36.png)  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp6/Screenshot%20from%202019-11-18%2021-41-43.png)
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp6/Screenshot%20from%202019-11-18%2021-41-48.png)
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp6/Screenshot%20from%202019-11-18%2021-42-08.png)  
 ## Bonus:  
 1. Apply Label Propagation Algorithm  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp6/Screenshot%20from%202019-11-18%2021-46-30.png)  
 2. Apply BFS algorithm  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp6/Screenshot%20from%202019-11-18%2021-46-49.png)
