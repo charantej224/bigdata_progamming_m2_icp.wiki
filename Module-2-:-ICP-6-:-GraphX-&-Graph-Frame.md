@@ -20,7 +20,6 @@ GraphFrames also provide powerful tools for running queries and standard graph a
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp6/Screenshot%20from%202019-11-18%2021-36-16.png)  
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp6/Screenshot%20from%202019-11-18%2021-37-05.png)  
 2. Triangle Count  
-Algorithm  
 * every vertices would be listed for neighbor vertices based on connected edges. 
 * loop through each of the neighbor vertices and find its neighbor vertex.
 * find the intersection between vertex from step1 and vertex from step2, that should give connected triangles. 
