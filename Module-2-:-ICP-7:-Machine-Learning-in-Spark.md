@@ -12,14 +12,20 @@ To help solve this problem, Spark provides a general machine learning library --
 ## Challenges
   
 ### Classification
+DataSet: https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/icp7/apps/datasets/adult.data  
+
 * Naïve Bayes
 * Decision Tree
 * Random Forest
 
 ### Clustering
+DataSet: https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/icp7/apps/datasets/dataset_diabetes/diabetic_data.csv  
+
 * KMeans
 
 ### Regression
+DataSet: https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/icp7/apps/datasets/imports-85.data  
+
 * Linear Regression
 * Logistic Regression
 
