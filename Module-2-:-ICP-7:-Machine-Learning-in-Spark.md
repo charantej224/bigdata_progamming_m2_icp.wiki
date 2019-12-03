@@ -14,18 +14,43 @@ To help solve this problem, Spark provides a general machine learning library --
 ### Classification
 DataSet: https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/icp7/apps/datasets/adult.data  
 
-* Naïve Bayes
-* Decision Tree
-* Random Forest
+* Naïve Bayes  
+**Code**   
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp7/Na%C3%AFve_Bayes/Screenshot%20from%202019-12-03%2012-31-30.png)  
+**Results**  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp7/Na%C3%AFve_Bayes/Screenshot%20from%202019-12-03%2012-32-10.png)  
+* Decision Tree  
+**Code**  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp7/Decision_Tree/Screenshot%20from%202019-12-03%2012-34-46.png)  
+**Results**  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp7/Decision_Tree/Screenshot%20from%202019-12-03%2012-35-12.png)  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp7/Decision_Tree/Screenshot%20from%202019-12-03%2012-34-46.png)  
+* Random Forest  
+**Code**  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp7/Random_Forest/Screenshot%20from%202019-12-03%2012-35-48.png)
+**Results**  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp7/Random_Forest/Screenshot%20from%202019-12-03%2012-36-25.png)  
 
 ### Clustering
 DataSet: https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/icp7/apps/datasets/dataset_diabetes/diabetic_data.csv  
 
-* KMeans
+* KMeans  
+**Code**  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp7/KMeans/Screenshot%20from%202019-12-03%2012-38-22.png)  
+**Results**  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp7/KMeans/Screenshot%20from%202019-12-03%2012-38-49.png)  
 
 ### Regression
 DataSet: https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/icp7/apps/datasets/imports-85.data  
 
-* Linear Regression
-* Logistic Regression
+* Linear Regression  
+**Code**  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp7/LinearRegression/Screenshot%20from%202019-12-03%2012-39-29.png)  
+**Results**  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp7/LinearRegression/Screenshot%20from%202019-12-03%2012-39-50.png)  
 
+* Logistic Regression  
+**Code**  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp7/Logistic_Regression/Screenshot%20from%202019-12-03%2012-40-27.png)  
+**Results**  
+![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp7/Logistic_Regression/Screenshot%20from%202019-12-03%2012-40-47.png)  
