@@ -149,3 +149,9 @@ Logistic regression is a statistical model that in its basic form uses a logisti
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp7/Logistic_Regression/Screenshot%20from%202019-12-03%2012-40-27.png)  
 **Results**  
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp7/Logistic_Regression/Screenshot%20from%202019-12-03%2012-40-47.png)  
+
+## Reference  
+1. https://spark.apache.org/docs/2.1.0/ml-guide.html  
+
+## Limitations  
+1. Spark currently only supports up to 4096 features through its GeneralizedLinearRegression interface  
