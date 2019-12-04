@@ -14,6 +14,31 @@ To help solve this problem, Spark provides a general machine learning library --
 ### Classification
 DataSet: https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/icp7/apps/datasets/adult.data  
 ***
+**Recommendations for classification algorithms** :   
+Several attempts has been made to use the column with >50K and <50K as labels, but the performance has been really low. which suggests the correlation matrix between the classes has not been particularly good. However, on comparison with age, the results have improved. However, Random Forest has been better performing in comparison with others. Apparantly, the whole performance is not so great.  
+Features thought would be better suited are :  
+level of education   
+hours spent for week  
+
+**Naive Bayes**   
+Accuracy: 0.0010407756491778697  
+Precision: 0.006406282289729283  
+Recall: 0.006406282289729283  
+F-measure: 0.006406282289729283  
+
+**Random Forest**  
+Accuracy: 0.03144706164299516  
+Precision: 0.04956581879658803  
+Recall: 0.04956581879658803  
+F-measure: 0.04956581879658803  
+
+**Decision Tree**   
+Accuracy: 0.02793799032988546  
+Precision: 0.04897119341563786  
+Recall: 0.04897119341563786  
+F-measure: 0.04897119341563786  
+***
+***
 _**Naïve Bayes**_  
 ***
 In machine learning we are often interested in selecting the best hypothesis (h) given data (d).
@@ -53,11 +78,33 @@ Random forests or random decision forests are an ensemble learning method for cl
 
 ### Clustering
 DataSet: https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/icp7/apps/datasets/dataset_diabetes/diabetic_data.csv  
+***  
+**Recommendations**   
+features taken into consideration:    
+to identify diabetes, from the record available, I think below are the right set of features that we can use to train the model.
+* admission_type_id  
+* discharge_disposition_id  
+* admission_source_id  
+* time_in_hospital  
+* num_lab_procedures  
+  
+Attempted with K value as 3:  
+Cluster Centers:   
+[ 1.88976688  3.66805625  5.01553426  4.01750456 40.90851585]  
+[ 1.85876347  3.79571305  6.22673672  5.57739499 64.11690599]  
+[ 2.62279958  3.69630479  6.74213335  3.33256869 13.24001396]  
+  
+Attempted with K value as 2:   
+Cluster Centers:  
+[ 2.28821023  3.58880208  5.55565814  3.50350379 24.50454545]  
+[ 1.83652522  3.80564795  5.89549105  5.02929812 56.2879918 ]  
 
+when k means is 2 we have centers as distinguishable. its not the case when K = 3. so K=2 seems to be ideal for the data provided.
+*** 
 ***
 _**k-means clustering**_  
 *** 
-k-means clustering is a method of vector quantization, originally from signal processing, that is popular for cluster analysis in data mining. k-means clustering aims to partition n observations into k clusters in which each observation belongs to the cluster with the nearest mean, serving as a prototype of the cluster. This results in a partitioning of the data space into Voronoi cells. k-Means minimizes within-cluster variances (squared Euclidean distances), but not regular Euclidean distances, which would be the more difficult Weber problem: the mean optimizes squared errors, whereas only the geometric median minimizes Euclidean distances.  
+k-means clustering is a method of vector quantification, originally from signal processing, that is popular for cluster analysis in data mining. k-means clustering aims to partition n observations into k clusters in which each observation belongs to the cluster with the nearest mean, serving as a prototype of the cluster. This results in a partitioning of the data space into Voronoi cells. k-Means minimizes within-cluster variances (squared Euclidean distances), but not regular Euclidean distances, which would be the more difficult Weber problem: the mean optimizes squared errors, whereas only the geometric median minimizes Euclidean distances.  
 
 **Code**  
 ![](https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/images/icp7/KMeans/Screenshot%20from%202019-12-03%2012-38-22.png)  
@@ -66,6 +113,17 @@ k-means clustering is a method of vector quantization, originally from signal pr
 
 ### Regression
 DataSet: https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/icp7/apps/datasets/imports-85.data  
+***  
+**Recommendations**   
+**Logistic Regression**  
+Coefficients: [0.0,0.0,0.000100509510875788]  
+Intercept: 0.22531532410664368  
+
+**Linear Regression**  
+Coefficients: [-0.0001822746428449108,0.0,-0.1686703625066946]  
+Intercept: 9.927665765794652  
+RMSE: 1.076342  
+r2: 0.249292  
 
 ***
 _**Linear Regression**_  
