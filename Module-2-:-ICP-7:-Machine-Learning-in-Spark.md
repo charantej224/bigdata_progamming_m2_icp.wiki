@@ -115,6 +115,11 @@ k-means clustering is a method of vector quantification, originally from signal 
 DataSet: https://github.com/charantej224/bigdata_progamming_m2_icp/blob/master/icp7/apps/datasets/imports-85.data  
 ***  
 **Recommendations**   
+Features selected for observing the model performance or prediction:  
+* length
+* width
+* height
+
 **Logistic Regression**  
 Coefficients: [0.0,0.0,0.000100509510875788]  
 Intercept: 0.22531532410664368  
